@@ -1,0 +1,151 @@
+:root{
+    --green: #193B29;
+	--cream: #F2E4C9;
+	--gold: #E6B93D;
+	--sage: #82966A;
+
+}
+
+/*-----------------------------------------------------------------------------------------*/
+
+
+nav{
+    background-color: var(--green);
+    display: grid;
+    grid-template-columns: 200px 300px auto;
+    padding: 3em;
+}
+
+#logo{
+    width: 150px;
+}
+
+#nav_title{
+    color: var(--cream);
+    align-self: center;
+    font-size: 3em;
+}
+
+.button{
+    border-radius: 20px;
+    border: solid 2px black;
+    color: var(--cream);
+    background-color: var(--sage);
+    padding: 20px;
+    margin: 1em;
+    font-size: 1.5em;
+}
+
+#buttons{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+
+#search{
+    border-radius: 20px;
+    border: solid 2px black;
+    width: 60px;
+}
+
+/*-----------------------------------------------------------------------------------------*/
+
+#back{
+    background-color: var(--cream);
+}
+
+#hero{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 40% 15% 15% 15%;
+    padding: 4em 4em 0.8em 4em;
+    background-color: var(--sage);
+}
+
+#hero_h{
+    grid-column: 1/2;
+    grid-row: 1/2;
+    font-size: 6.5em;
+    color: var(--cream);
+    padding: 0px 0px 0px 0px;
+    margin: 0px 0px 0px 0px;
+}
+
+#hero_p{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    font-size: 2em;
+    color: var(--gold);
+}
+
+#hero_a{
+    grid-column: 1/2;
+    grid-row: 3/5;
+    color: var(--gold);
+    background-color: #82966A;
+    border: var(--gold) solid 4px;
+    border-radius: 20px;          
+    justify-self: center;
+    align-self: center;
+    padding: 1em;
+    font-size: 1.6em;
+}
+
+#hero_img{
+    grid-column: 2/3;
+    grid-row: 1/5;
+    max-width: 750px;
+}
+
+#info{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 1em 0em 3em 0em;
+}
+
+#info1{
+    grid-column: 1/2;
+}
+
+#info2{
+    grid-column: 2/3;
+}
+
+#info3{
+    grid-column: 3/4;
+}
+
+.more_info{
+    justify-self: center;
+    color:#092B19;
+}
+
+.info_h{
+    font-size: 1em;
+}
+
+.info_p{
+    font-size: 1em;
+}
+
+/*-----------------------------------------------------------------------------------------*/
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--green);
+    padding: 1.5em;
+}
+
+#f1{
+    justify-content: flex-start;
+    color: white;
+    font-size: 1.5em;
+}
+
+#f2{
+    justify-content: flex-end;
+    color: white;
+    font-size: 1.5em;
+}

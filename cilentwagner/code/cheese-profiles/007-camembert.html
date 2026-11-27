@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camembert | Cheesy-pedia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #193B29;
+      --secondary: #F2E4C9;
+      --accent-one: #E6B93D;
+      --accent-two: #82966A;
+      --ink: #243126;
+      --muted: #687267;
+      --paper: #fffdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 16px;
+      background: #eee9df;
+      color: var(--ink);
+      font-family: "Lora", Georgia, serif;
+      line-height: 1.65;
+    }
+    .profile {
+      width: min(760px, 100%);
+      margin: 0 auto;
+      overflow: hidden;
+      background: var(--paper);
+      border: 1px solid #d8cfbd;
+      border-radius: 18px;
+      box-shadow: 0 14px 38px rgba(25, 59, 41, .12);
+    }
+    .hero {
+      padding: 28px 34px 30px;
+      color: var(--secondary);
+      background: var(--primary);
+    }
+    .topline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      font: 700 11px/1.4 "Lora", Georgia, serif;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .tag {
+      padding: 5px 10px;
+      color: var(--primary);
+      background: var(--accent-two);
+      border-radius: 999px;
+      letter-spacing: .06em;
+    }
+    .origin { color: var(--secondary); opacity: .85; }
+    h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; }
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 7vw, 54px);
+      line-height: 1.08;
+      letter-spacing: -.025em;
+    }
+    .subtitle {
+      margin: 9px 0 0;
+      color: var(--accent-one);
+      font-size: 17px;
+      font-style: italic;
+    }
+    .milk { margin: 15px 0 0; font-size: 13px; opacity: .9; }
+    main { padding: 30px 34px 34px; }
+    .rating-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .rating-row strong { font-size: 17px; }
+    .low-lactose {
+      padding: 5px 10px;
+      color: #29452d;
+      background: #e6efdf;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .stars {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin: 10px 0 2px;
+      color: var(--accent-one);
+      font: 34px/1 Arial, sans-serif;
+    }
+    .stars .empty { color: #c9c7bf; }
+    .score {
+      margin-left: 7px;
+      color: #9a7014;
+      font: 700 24px/1 "Lora", Georgia, serif;
+    }
+    .note { margin: 8px 0 0; color: var(--muted); font-size: 12px; }
+    hr {
+      height: 1px;
+      margin: 24px 0;
+      border: 0;
+      background: #e5ddcf;
+    }
+    section { margin-top: 23px; }
+    h2 {
+      margin: 0 0 10px;
+      color: var(--primary);
+      font-size: 25px;
+      line-height: 1.2;
+    }
+    p { margin: 0 0 12px; }
+    ol { margin: 8px 0 0; padding-left: 22px; }
+    li { margin: 0 0 8px; padding-left: 4px; }
+    li::marker { color: #9b741c; font-weight: 700; }
+    .guide-list { padding-left: 20px; }
+    .facts {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+    .facts th, .facts td {
+      padding: 9px 11px;
+      border-bottom: 1px solid #e9e1d4;
+      text-align: left;
+      vertical-align: top;
+    }
+    .facts th {
+      width: 34%;
+      color: var(--primary);
+      font-weight: 700;
+    }
+    .verdict {
+      margin-top: 26px;
+      padding: 19px 21px;
+      background: var(--secondary);
+      border-left: 5px solid var(--accent-one);
+      border-radius: 8px;
+    }
+    .verdict h2 { margin-bottom: 7px; font-size: 21px; }
+    .verdict p { margin: 0; }
+    footer {
+      padding: 14px 34px;
+      color: #667064;
+      background: #f7f2e8;
+      font-size: 11px;
+    }
+    @media (max-width: 520px) {
+      body { padding: 14px 8px; }
+      .hero { padding: 23px 22px; }
+      main { padding: 24px 22px; }
+      footer { padding: 13px 22px; }
+      .topline { align-items: flex-start; flex-direction: column; }
+      .facts th { width: 40%; }
+    }
+    @media print {
+      body { padding: 0; background: white; }
+      .profile { width: 100%; border: 0; box-shadow: none; }
+    }
+      .low-lactose.moderate { color: #6b4b0c; background: #f7e8c2; }
+    .low-lactose.higher { color: #7a2e1d; background: #f6dcd3; }
+</style>
+</head>
+<body>
+  <article class="profile">
+    <header class="hero">
+      <div class="topline">
+        <span class="tag">Cheese Profile #007</span>
+        <span class="origin">French Origin</span>
+      </div>
+      <h1>Camembert</h1>
+      <p class="subtitle">Normandy&#x27;s bloomy-rind icon</p>
+      <p class="milk">Milk type: Cow</p>
+    </header>
+
+    <main>
+      <div class="rating-row">
+        <strong>Lactose Safety Rating</strong>
+        <span class="low-lactose">Very low lactose</span>
+      </div>
+      <div class="stars" aria-label="4 out of 5 stars">
+        <span>★</span><span>★</span><span>★</span><span>★</span><span class="empty">★</span>
+        <span class="score">4/5</span>
+      </div>
+      <p class="note">Ripening keeps lactose low, typically 0 to 1 g per 100 g. Not guaranteed safe for everyone.</p>
+
+      <hr>
+
+      <section>
+        <h2>Brief History</h2>
+        <p>Camembert comes from the village of Camembert in Normandy. Local legend credits farmer Marie Harel with creating it in 1791. The round wooden box introduced in the 1890s let it travel long distances, and it became a symbol of French cheese worldwide.</p>
+      </section>
+
+      <section>
+        <h2>How It's Made</h2>
+        <ol>
+          <li><strong>Milk preparation:</strong> Cow&#x27;s milk is warmed and inoculated with cultures.</li>
+          <li><strong>Curd formation:</strong> Rennet is added and a soft curd forms.</li>
+          <li><strong>Ladling:</strong> The curd is ladled into small round molds in layers and left to drain.</li>
+          <li><strong>Salting and mold:</strong> Wheels are salted and the white rind mold is applied.</li>
+          <li><strong>Ripening:</strong> The cheese ripens for about three weeks or more before being boxed.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Lactose Intolerance Survival Guide</h2>
+        <ul class="guide-list">
+          <li><strong>Lactose level:</strong> Low; ripening breaks most of it down.</li>
+          <li><strong>Ripe vs. young:</strong> A soft, fully ripe Camembert generally holds less lactose.</li>
+          <li><strong>Rind:</strong> Safe to eat and not a lactose concern.</li>
+          <li><strong>Serving suggestion:</strong> Start with a wedge rather than a whole baked round.</li>
+          <li><strong>Verdict:</strong> A soft cheese that&#x27;s usually well tolerated.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Cheese Facts</h2>
+        <table class="facts">
+          <tbody>
+            <tr><th>Origin</th><td>Normandy, France</td></tr>
+            <tr><th>Milk</th><td>Cow</td></tr>
+            <tr><th>Texture</th><td>Soft, creamy, bloomy rind</td></tr>
+            <tr><th>Flavor</th><td>Earthy, mushroomy, buttery</td></tr>
+            <tr><th>Aging</th><td>3 to 6 weeks</td></tr>
+            <tr><th>Best uses</th><td>Cheese boards, baking, baguettes</td></tr>
+            <tr><th>Lactose-free?</th><td>No, but very low</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <aside class="verdict">
+        <h2>Cheesy-pedia Survival Verdict</h2>
+        <p>Camembert is a pleasant surprise for sensitive stomachs. Ripe and in moderation, it&#x27;s generally a safe pick.</p>
+      </aside>
+    </main>
+
+    <footer>
+      Rating note: 4/5 is a general guide, not a medical guarantee. A 5/5 is reserved for cheeses verified to contain no lactose or negligible amounts that are safe for virtually all lactose-intolerant consumers.
+    </footer>
+  </article>
+</body>
+</html>
