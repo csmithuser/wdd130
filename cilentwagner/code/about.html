@@ -7,24 +7,124 @@
     <link href="css.css" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <nav>
-            <a  href="index.html"><img src="images/cheesy-pedia-logo.png" id="logo"></a>
-            <h1 id="nav_title">Cheesy-Pedia</h1>
-            <div id="buttons">
-                <a href="index.html" class="button">Home</a>
-                <a href="browse.html" class="button">Browse</a>
-                <a href="about.html" class="button">About Us</a>
-                <img src="images/search_img.png" id="search">
+    <div id="back2">
+        <header>
+            <nav>
+                <a  href="index.html"><img src="images/cheesy-pedia-logo.png" id="logo"></a>
+                <h1 id="nav_title">Cheesy-Pedia</h1>
+                <div id="buttons">
+                    <a href="index.html" class="button">Home</a>
+                    <a href="browse.html" class="button">Browse</a>
+                    <a href="about.html" class="button">About Us</a>
+                    <img src="images/search_img.png" id="search">
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div id="kitchen">
+                <p id="kitchen_p">ABOUT US</p>
+                <h1 id="kitchen_h">A cheese encyclopedia
+    for people whose
+    stomachs have opinions.</h1>
+                <p id="kitchen_p2">Cheesy-pedia began as a silly project that was meant to be a satirical
+                    page for a WDD130 class at BYU-I, but it has    grown into a useful web
+                    page for lactose intolerant individuals
+                </p>
+                <img src="images/kitchen.jpg" id="kitchen_img">
             </div>
-        </nav>
-    </header>
-    <main>
+            <div id="profile">
+                <h1 id="profile_h">What you'll find on every profile</h1>
+                <div class="box" id="box1">
+                    <h1>Brief history</h1>
+                    <p>Where the cheese comes from and
+    how it got its name.</p>
+                </div>
+                <div class="box" id="box2">
+                    <h1>How it's made</h1>
+                    <p>Five steps from milk to finished
+    cheese.</p>
+                </div>
+                <div class="box" id="box3">
+                    <h1>Lactose survival guide</h1>
+                    <p>Which styles to pick and how much
+    to start with.</p>
+                </div>
+                <div class="box" id="box4">
+                    <h1>Quick facts</h1>
+                    <p>Origin, milk, texture, flavor, aging and
+    best uses.</p>
+                </div>
+            </div>
+            <h1 id="lac_h">How we rate lactose</h1>
+            <p class="lac_p">Each star rating reflects published lactose figures per 100 g of cheese, using consortium
+    certifications and lab data where they exist.</p>
+            <table>
+                <tr>
+                    <th>Rating</th>
+                    <th>Meaning</th>
+                    <th>Typical lactose </th>
+                    <th>Examples</th>
+                </tr>
+                <tr>
+                    <td>★★★★★ 5/5 </td>
+                    <td>Naturally lactose-free</td>
+                    <td>Under 0.1 g</td>
+                    <td>Parmigiano-Reggiano, Gorgonzola</td>
+                </tr>
+                <tr>
+                    <td>★★★★☆ 4/5</td>
+                    <td>Very low</td>
+                    <td>Under about 1 g</td>
+                    <td>Brie, aged Cheddar</td>
+                </tr>
+                <tr>
+                    <td>★★★☆☆ 3/5</td>
+                    <td>Moderate</td>
+                    <td>About 1–3 g</td>
+                    <td>Feta, Halloumi, Mozzarella</td>
+                </tr>
+                <tr id="tr">
+                    <td>★★☆☆☆ 2/5</td>
+                    <td>Higher</td>
+                    <td>About 2–5 g</td>
+                    <td>Ricotta, Cream Cheese</td>
+                </tr>
+            </table>
+            <p class="lac_p">Ratings are a general guide, not medical advice. Talk to your doctor or a dietitian about your own tolerance.</p>
+            
+            <div id="who">
+                <h1 id="who_h">Who's behind it</h1>
+                <div id="mik">
+                    <img src="images/mikey.jpg" id="mik_img">
+                    <h1>Jacob (Mikey)</h1>
+                    <p>Creator/curator</p>
+                </div>
+                <div id="con">
+                    <img src="images/percy.jpg" id="con_img">
+                    <h1>Connor</h1>
+                    <p>Lead Developer</p>
+                </div>
+            </div>
+            <div id="contact">
+                <h1 id="contact_h">Get in touch</h1>
+                <p id="contact_p">Spotted an error, or want a cheese added? Send us a
+    note.</p>
+                <form>
+                    <label for="name" id="name_name">Name</label>
+                    <input type="text" id="name" name="name" value="John">
+                    <label for="email" id="email_email">Email</label>
+                    <input type="text" id="email" name="email" value="abc123@gmail.com">
+                    <label for="message" id="message_message">Message</label>
+                    <input type="text" id="message" name="message">
+                    <input type="submit" value="Send Message" id="submi">
+                </form>
+            </div>
         
-    </main>
-    <footer>
-        <p id="f1">Ratings are a general guide, not medical advice. </p>
-        <p id="f2">© [2005] Cheesy-pedia · [cheese123@gmail.com]</p>
-    </footer>
+        </main>
+        <footer>
+            <p id="f1">Ratings are a general guide, not medical advice. </p>
+            <p id="f2">© [2026] Cheesy-pedia · [cheese123@gmail.com]</p>
+        </footer>
+    </div>
 </body>
 </html>
